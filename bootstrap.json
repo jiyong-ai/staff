@@ -1,9 +1,9 @@
 {
-  "version": "3.1.40",
-  "file": "bootstrap/clipflow-bootstrap-3.1.40.zip",
-  "size": 55809,
-  "sha256": "fce5f091fb84234c20b179c6db53b404cde3f96e1c7a3e3e37b1dc19e4ea26c7",
+  "version": "3.1.41",
+  "file": "bootstrap/clipflow-bootstrap-3.1.41.zip",
+  "size": 55810,
+  "sha256": "2e373edc951c6abb8b692dab2c11333d22fe6355aab782d7831fd0fc1ad63a6c",
   "min_python": "3.8",
   "publisher_min_python": "3.10",
-  "sig": "hHyDf8UtLn2DsX3OynNtdptvgx4nJycEtAvgR0mJ4yui+vs2PZf6o3aFbEh/DZsDZ+6NUIdEPYW9TPcZAKpLwykC4/lcDu3sVBlPx3KSvE5zAg+SwDfziBUKo7MNrWx08+4zBro9DQr0zIWNdrFK8xXF0Xp6GctssTTClf/IWJlpPTCLbR8Xaz0pbr0I9OXpu67SowNsrKM3KJJLO2zj5SO1pHECQGev1L+g3hSgopsTvArduiStqd6P2uy0As41oaNgeneBcq8axVMrDc4sAbHd4qQIUtNhaVUG1HNYBCjW32KAxC3HqqpABvEWxMwHVnihoAchW30nFnIhf4TUntCZtJj92O1qpRcSqjCUYbM5AKRHeyfDgVZTCKeJ21FpJQrqA4nw4LHv1Sv0YtkW2igZt3euhRB8x99/rRUBaqlG/PUZZlmjFEJDqZHpMf+0uRL5xmJk2921b7btQrVkEgwVIzSgr5x9CtbzVNDyePho694/7Md/FdSDXcCK/WdO"
+  "sig": "feH3b3C4RfeskdlYEwHeaU8NY2vEWZsoHhxUeSJQA2bqN792XDK6eIq7kCClWeWgZs1EYsC/N92oc1ZaJbQnLJVjGLZUdUQRG3NtJScg5g23B3h0jAjJE03+izLcilpIlE72ClG1kK1eXO2GLUD6DosLIpRg5El+44d6iE6G4cQdekovj5+pZT3Sb7j8jDxU6bfABDAwhF0qXwYOTsRSJRmbyf8jc6/FCwYhhRAJPLbYXC4WwPQE0UWaqQnJNkXnsrqWjGc90CkqyPKhcqcF1zcpUuzo+kClZmp647zh+M5hF4j68ZVprWYHplHyXygSheD87H20l5p07DDN2pNWlXOLQIqyAHwPUxIJrvuIvcAw2f1x+BQDCznGVZT5P5no9plGcypahE1SgPhiLTMn5JDHvml7vT9kg1BTMdmf9C7NqkeNmokrj9qbSi/ZQ7qMuLraOp3Xv9/Xj3F6YzttM2okyoISvYxKQKOVm+hgNWq4eOA2tNcQCoDctrUhseyB"
 }
